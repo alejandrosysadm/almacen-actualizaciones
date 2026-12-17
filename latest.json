@@ -1,9 +1,9 @@
 {
-  "version": "1.4.6",
+  "version": "1.4.7",
   "fecha": "2026-12-17",
-  "archivo": "almacen-1.4.6.tar.gz",
-  "sha256": "c3cf5c7e96d33d983a4fb455d4df084729d6b0bdaecff0e8f003a90097c57846",
-  "firma": "R27rOTzsuN2qf7IRgu_CtZN1C_i3pdr02OiMcImXZrseYzz_gX_TF6xw1I5lgcBopG239C7OdfysEOwBH6TDDQ",
+  "archivo": "almacen-1.4.7.tar.gz",
+  "sha256": "d484605bbb008ce54a7b63872f780cd3243b4ca8e06cd127ab2c492a91972fcc",
+  "firma": "g7_Lhz8vD8VrKhZpJ2P39iEQ9i-qBzkJ7BJVP9pJxb6uANADvXNlSrwjMDIDOF1wBfLU5JC3hqMwukHn67CbCw",
   "node": "v22.23.3",
   "notas": ""
 }
