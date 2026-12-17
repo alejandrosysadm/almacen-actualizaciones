@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.4.9",
+    "fecha": "2026-12-17",
+    "archivo": "almacen-1.4.9.tar.gz",
+    "sha256": "05a66e7b659074a085e75558fe4676f30daa319cd6513f2dbfe17ca0584cbb35",
+    "node": "v22.23.3",
+    "notas": "",
+    "firma": "M3MWUUZoFlOzIt8DxFh6Tda9SwbcfjH7r-NxPPyWM-Ir-17LVxDv-rXcIWRPU5ObERCAU3I5umrjLSfZb15CAg"
+  },
+  {
     "version": "1.4.8",
     "fecha": "2026-12-17",
     "archivo": "almacen-1.4.8.tar.gz",
